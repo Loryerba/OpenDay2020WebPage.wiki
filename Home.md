@@ -72,7 +72,7 @@ Il sito web è composto da 6 pagine:
 * Testing & Debug: Inizio(01/12/2020), Fine (10/12/2020)
 ---
 ### Scadenza:
-Venerdi 11 Dicembre 2020
+* Venerdi 11 Dicembre 2020
 ---
 ### Budget:
 * Per lo sviluppo di questo prodotto non è richiesto nessun tipo di budget.
