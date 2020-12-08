@@ -79,6 +79,7 @@ Il sito web è composto da 6 pagine:
 ---
 ### Prodotto Finale:
 Link del sito: [HW-MANIA](http://hwmania.altervista.org/)
+---
 ### Note:
 > Si è consapevoli della presenza di molteplici siti che offrono tale servizio, ma molti di quest'ultimi sono in lingua inglese. Infatti uno dei tanti obbiettivi è quello di far conoscere anche in Italia il mondo del "Pc Master Race" e invitare persone di ogni età a costruirsi un pc customizzato.
 
