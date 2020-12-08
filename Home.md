@@ -54,12 +54,12 @@ Il sito web è composto da 6 pagine:
      * Interfaccia Configuratore Avanzato (**Erba Lorenzo**)
      * Interfaccia Periferiche (**Cacciarino Matteo**)
 2. Programmazione back-end
-     * Scripting JavaScript HomePage
-     * Scripting JavaScript Wiki
-     * Scripting JavaScript Configurazioni Consigliate
-     * Scripting JavaScript Configuratore Base
-     * Scripting JavaScript Configuratore Avanzato
-     * Scripting JavaScript Periferiche
+     * Scripting JavaScript HomePage (**Erba Lorenzo**)
+     * Scripting JavaScript Wiki (**Ballerini Nicholas**)
+     * Scripting JavaScript Configurazioni Consigliate (**Ballerini Nicholas**)
+     * Scripting JavaScript Configuratore Base (**Cacciarino Matteo**)
+     * Scripting JavaScript Configuratore Avanzato (**Erba Lorenzo**)
+     * Scripting JavaScript Periferiche (**Cacciarino Matteo**)
 
 ---
 
