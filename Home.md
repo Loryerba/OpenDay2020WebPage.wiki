@@ -45,14 +45,14 @@ Il sito web è composto da 6 pagine:
 * Microsoft Project => Realizzazione della timeline e milestones 
 
 ---
-### Attività necessarie per la realizzazione del sito web:
+### Attività necessarie per la realizzazione del sito web in relazione ai ruoli:
 1. Programmazione front-end
-     * Interfaccia HomePage
-     * Interfaccia Wiki
-     * Interfaccia Configurazioni Consigliate
-     * Interfaccia Configuratore Base
-     * Interfaccia Configuratore Avanzato
-     * Interfaccia Periferiche
+     * Interfaccia HomePage (**Erba Lorenzo**)
+     * Interfaccia Wiki (**Ballerini Nicholas**)
+     * Interfaccia Configurazioni Consigliate (**Ballerini Nicholas**)
+     * Interfaccia Configuratore Base (**Cacciarino Matteo**)
+     * Interfaccia Configuratore Avanzato (**Erba Lorenzo**)
+     * Interfaccia Periferiche (**Cacciarino Matteo**)
 2. Programmazione back-end
      * Scripting JavaScript HomePage
      * Scripting JavaScript Wiki
